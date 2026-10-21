@@ -6,33 +6,49 @@ Architectural walking tour site for Nick Heydon.
 
 ## Structure
 
-Plain static HTML, no build step. Five files render the live site and three alternate concept drafts.
+Plain static HTML, no build step. `index.html` is the live site; the four concept folders are design drafts.
 
 ```
 .
-├── index.html              # Homepage (live) — mirrors concept-3
+├── index.html              # Homepage (live)
 ├── concept-1/index.html    # Editorial draft (Outfit, bold colour)
 ├── concept-2/index.html    # Field Notes draft (sage panels, dossier)
-├── concept-3/index.html    # Terrain — current live concept
+├── concept-3/index.html    # Terrain — the concept the live homepage grew out of
 ├── concept-4/index.html    # Quiet draft (Insel Hombroich-inspired)
 ├── vercel.json             # Clean URLs, no trailing slash
 ├── preferredphoto1.jpg     # Closing quote — Nick + Tudor house
-├── preferredphoto2.jpg     # FIELD strip — tour group only (cropped, mirrored)
+├── city.jpg                # FIELD strip — Nick with a group outside Parliament House
+├── preferredphoto2.jpg     # Previous FIELD strip photo (no longer used)
 ├── image9.jpeg             # Top portrait — Nick with a group in South Yarra
 └── design{1,2,3,4}.js      # Original React design refs (unused, kept for archive)
 ```
 
-The homepage and `concept-3/index.html` are kept in sync by hand. If you change one, change the other.
+The concept drafts are no longer kept in sync with the homepage. Change `index.html` only.
 
 ## The walks
 
 | # | Title | Subhead | Duration / Price | TryBooking |
 |---|---|---|---|---|
-| 01 | City Lunchtime Walk | Top End of Town | 45 min / $25 | [DPCPF](https://www.trybooking.com/DPCPF) |
+| 01 | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $30 | [DPCPF](https://www.trybooking.com/DPCPF) |
 | 02 | Building Creative Melbourne | How architecture, art and big ideas shaped our city | 2 hr / $50 | [DOMNY](https://www.trybooking.com/DOMNY) |
-| 03 | Howard Lawson | Glamour by the Yarra | 2 hr / $50 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
+| 03 | Howard Lawson | Glamour by the Yarra | 2.5 hr / $50 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
 | 04 | Train & Walk | South Yarra to Anzac Station | 2 hr / $50 | [DMWYX](https://www.trybooking.com/DMWYX) |
-| 05 | CBD Espresso & Architecture | Early morning | 1 hr / $25 incl coffee | _Coming Soon — booking disabled_ |
+
+The CBD Espresso & Architecture walk was dropped from the site on 8 September 2026.
+
+## Branches
+
+- `main` is production. Vercel deploys it on every push. It has the homepage only.
+- `seo-ai-search` holds the SEO and AI search work (tour pages, hub page, schema, `sitemap.xml`, `robots.txt`) and has not been merged yet.
+
+Since October 2026, content changes (Nick's City Hour, the Parliament photo, Google Analytics) have been made on both branches, so they should merge cleanly. Until `seo-ai-search` is merged, make any homepage change on both.
+
+## Analytics and Search Console
+
+- **Google Analytics 4**, measurement ID `G-BQDYD9R6VF`. The gtag snippet sits at the top of `<head>` on every live page (added 14 October 2026). The concept drafts are not tagged. Any new page needs the same snippet.
+- **Google Search Console**, Domain property for `nickwalksmelbourne.com.au`, verified with a DNS TXT record. DNS is at GoDaddy (`ns75/ns76.domaincontrol.com`), which is also the registrar.
+- The domain has two `google-site-verification` TXT records: `sYNWEoPQ…`, which was already there, and `JjuJE-HE…`, added in October 2026 for Search Console. Leave both in place. The older one may belong to Google Workspace, since the SPF record points at Google mail.
+- Submit `https://nickwalksmelbourne.com.au/sitemap.xml` under Sitemaps in Search Console once `seo-ai-search` is merged. Until then the sitemap does not exist on the live site.
 
 ## Type & palette (Concept 3 / live)
 
@@ -61,7 +77,7 @@ Implementation plan when ready:
 
 - Nick creates the account; the site needs only the form ID / endpoint URL
 - Build the signup block in our own HTML/CSS (lime highlight, JetBrains Mono labels) rather than the provider's widget
-- Add to both `index.html` and `concept-3/index.html`
+- Add to `index.html`, plus the tour pages and hub once they are live
 - Seed the list from TryBooking booking exports (attendee emails; add a consent checkbox at booking ideally). Providers handle unsubscribe links and Australian spam-act compliance
 
 ## Contact
