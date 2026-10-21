@@ -25,7 +25,8 @@ Plain static HTML, no build step. The homepage keeps its styles inline; the tour
 ├── vercel.json                                   # Clean URLs, no trailing slash
 ├── image9.jpeg                                   # Portrait — Nick with a group in South Yarra
 ├── preferredphoto1.jpg                           # Closing quote — Nick + Tudor house
-├── preferredphoto2.jpg                           # FIELD strip — tour group only (mirrored)
+├── city.jpg                                      # FIELD strip — Nick with a group outside Parliament House
+├── preferredphoto2.jpg                           # Previous FIELD strip photo (no longer used)
 ├── *.webp                                        # Optimised copies used on the tour pages
 └── design{1,2,3,4}.js                            # Original React design refs (unused, archive)
 ```
@@ -60,6 +61,20 @@ Things Nick should confirm on the tour pages: the private/corporate walk offer, 
 
 The CBD Espresso & Architecture walk was dropped from the site on 8 September 2026 and has no page. The brief suggested `/melbourne-cbd-architecture-walking-tour/` for it; add that page if the walk comes back.
 
+## Branches
+
+- `main` is production. Vercel deploys it on every push. It has the homepage only.
+- `seo-ai-search` holds the SEO and AI search work (tour pages, hub page, schema, `sitemap.xml`, `robots.txt`) and has not been merged yet.
+
+Since October 2026, content changes (Nick's City Hour, the Parliament photo, Google Analytics) have been made on both branches, so they should merge cleanly. Until `seo-ai-search` is merged, make any homepage change on both.
+
+## Analytics and Search Console
+
+- **Google Analytics 4**, measurement ID `G-BQDYD9R6VF`. The gtag snippet sits at the top of `<head>` on every live page (added 14 October 2026). The concept drafts are not tagged. Any new page needs the same snippet.
+- **Google Search Console**, Domain property for `nickwalksmelbourne.com.au`, verified with a DNS TXT record. DNS is at GoDaddy (`ns75/ns76.domaincontrol.com`), which is also the registrar.
+- The domain has two `google-site-verification` TXT records: `sYNWEoPQ…`, which was already there, and `JjuJE-HE…`, added in October 2026 for Search Console. Leave both in place. The older one may belong to Google Workspace, since the SPF record points at Google mail.
+- Submit `https://nickwalksmelbourne.com.au/sitemap.xml` under Sitemaps in Search Console once `seo-ai-search` is merged. Until then the sitemap does not exist on the live site.
+
 ## Type & palette (Concept 3 / live)
 
 - Display: Inter 500 (`--display`)
@@ -87,7 +102,7 @@ Implementation plan when ready:
 
 - Nick creates the account; the site needs only the form ID / endpoint URL
 - Build the signup block in our own HTML/CSS (lime highlight, JetBrains Mono labels) rather than the provider's widget
-- Add to both `index.html` and `concept-3/index.html`
+- Add to `index.html`, plus the tour pages and hub once they are live
 - Seed the list from TryBooking booking exports (attendee emails; add a consent checkbox at booking ideally). Providers handle unsubscribe links and Australian spam-act compliance
 
 ## Contact
