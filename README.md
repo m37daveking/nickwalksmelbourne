@@ -54,10 +54,10 @@ Things Nick should confirm on the tour pages: the private/corporate walk offer, 
 
 | # | Title | Subhead | Duration / Price | TryBooking |
 |---|---|---|---|---|
-| 01 | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $30 | [DPCPF](https://www.trybooking.com/DPCPF) |
-| 02 | Building Creative Melbourne | How architecture, art and big ideas shaped our city | 2 hr / $50 | [DOMNY](https://www.trybooking.com/DOMNY) |
-| 03 | Howard Lawson | Glamour by the Yarra | 2.5 hr / $50 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
-| 04 | Train & Walk | South Yarra to Anzac Station | 2 hr / $50 | [DMWYX](https://www.trybooking.com/DMWYX) |
+| 01 | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $40 | [DPCPF](https://www.trybooking.com/DPCPF) |
+| 02 | Building Creative Melbourne | How architecture, art and big ideas shaped our city | 2 hr / $60 | [DOMNY](https://www.trybooking.com/DOMNY) |
+| 03 | Howard Lawson | Glamour by the Yarra | 2.5 hr / $60 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
+| 04 | Train & Walk | South Yarra to Anzac Station | 2 hr / $60 | [DMWYX](https://www.trybooking.com/DMWYX) |
 | 05 | Garden of the Moon | Australia’s weirdest beach resort | 2 hr / $60, limited release, Arthurs Seat | [DSBPC](https://www.trybooking.com/DSBPC) |
 
 The CBD Espresso & Architecture walk was dropped from the site on 8 September 2026 and has no page. The brief suggested `/melbourne-cbd-architecture-walking-tour/` for it; add that page if the walk comes back.
