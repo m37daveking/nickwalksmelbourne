@@ -29,11 +29,13 @@ The concept drafts are no longer kept in sync with the homepage. Change `index.h
 
 | # | Title | Subhead | Duration / Price | TryBooking |
 |---|---|---|---|---|
-| 01 | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $40 | [DPCPF](https://www.trybooking.com/DPCPF) |
-| 02 | Building Creative Melbourne | How architecture, art and big ideas shaped our city | 2 hr / $60 | [DOMNY](https://www.trybooking.com/DOMNY) |
-| 03 | Howard Lawson | Glamour by the Yarra | 2.5 hr / $60 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
-| 04 | Train & Walk | South Yarra to Anzac Station | 2 hr / $60 | [DMWYX](https://www.trybooking.com/DMWYX) |
-| 05 | Garden of the Moon | Australia’s weirdest beach resort | 2 hr / $60, limited release, Arthurs Seat | [DSBPC](https://www.trybooking.com/DSBPC) |
+| 01 | Garden of the Moon | Australia’s weirdest beach resort | 2 hr / $60, limited release, Arthurs Seat | [DSBPC](https://www.trybooking.com/DSBPC) |
+| 02 | Howard Lawson | Glamour by the Yarra | 2.5 hr / $60 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
+| 03 | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $40 | [DPCPF](https://www.trybooking.com/DPCPF) |
+| Hidden | Building Creative Melbourne | How architecture, art and big ideas shaped our city | 2 hr / $60 | [DOMNY](https://www.trybooking.com/DOMNY) |
+| Hidden | Train & Walk | South Yarra to Anzac Station | 2 hr / $60 | [DMWYX](https://www.trybooking.com/DMWYX) |
+
+Building Creative Melbourne and Train & Walk were hidden from the homepage on 30 November 2026. Their cards are still in `index.html` inside an HTML comment, so uncomment them to bring them back.
 
 The CBD Espresso & Architecture walk was dropped from the site on 8 September 2026.
 
