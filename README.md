@@ -26,7 +26,7 @@ Plain static HTML, no build step. The homepage keeps its styles inline; the tour
 ├── vercel.json                                   # Clean URLs, no trailing slash
 ├── image9.jpeg                                   # Portrait — Nick with a group in South Yarra
 ├── preferredphoto1.jpg                           # Closing quote — Nick + Tudor house
-├── city.jpg                                      # FIELD strip — Nick with a group outside Parliament House
+├── city.jpg                                      # Former FIELD strip photo, Nick outside Parliament House (strip removed 30 Nov 2026, no longer used)
 ├── preferredphoto2.jpg                           # Previous FIELD strip photo (no longer used)
 ├── *.webp                                        # Optimised copies used on the tour pages
 └── design{1,2,3,4}.js                            # Original React design refs (unused, archive)
