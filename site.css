@@ -434,6 +434,7 @@ footer {
 }
 .foot-row a { text-decoration: none; }
 .foot-row a:hover { color: var(--ink); }
+.foot-links { display: inline-flex; gap: 28px; flex-wrap: wrap; }
 .social-links { display: inline-flex; align-items: center; gap: 20px; }
 .social-links a { display: inline-flex; color: var(--ink); text-decoration: none; transition: opacity 0.15s ease; }
 .social-links a:hover { opacity: 0.6; }
