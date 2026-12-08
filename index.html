@@ -125,6 +125,9 @@
       align-items: flex-end;
       gap: 48px;
       padding: 40px max(32px, calc((100vw - 1300px) / 2 + 32px)) 36px;
+      --terrain-w: clamp(220px, 24vw, 340px);
+      --logo-w: clamp(240px, 34vw, 480px);
+      --hero-pad-top: 40px;
     }
     .grid-overlay {
       position: absolute;
@@ -142,7 +145,7 @@
       position: absolute;
       top: 16px;
       left: max(8px, calc((100vw - 1300px) / 2 + 8px));
-      width: clamp(220px, 24vw, 340px);
+      width: var(--terrain-w);
       aspect-ratio: 1/1;
       z-index: 1;
       pointer-events: none;
@@ -231,9 +234,12 @@
     .brand {
       position: relative;
       display: block;
-      width: clamp(240px, 34vw, 480px);
+      width: var(--logo-w);
       height: auto;
       flex-shrink: 0;
+      /* Centre the wordmark (619/1230 aspect) on the circles, whose centre sits 16px + half their width down */
+      align-self: flex-start;
+      margin-top: calc(16px + var(--terrain-w) / 2 - var(--logo-w) * 619 / 1230 / 2 - var(--hero-pad-top));
       z-index: 6;
       pointer-events: none;
     }
@@ -683,6 +689,8 @@
         align-items: stretch;
         gap: 0;
         padding: 20px 20px 20px;
+        --logo-w: min(78vw, 420px);
+        --hero-pad-top: 20px;
       }
       .terrain {
         top: 16px;
@@ -693,7 +701,6 @@
 
       .brand {
         position: static;
-        width: min(78vw, 420px);
       }
       .info {
         position: static;
