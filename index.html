@@ -323,10 +323,11 @@
     /* About */
     .about-grid {
       display: grid;
-      grid-template-columns: 1fr;
-      gap: 0;
+      grid-template-columns: minmax(280px, 420px) 1fr;
+      gap: 64px;
       align-items: start;
     }
+    .about-grid .portrait { aspect-ratio: 1133 / 1053; margin: 0; }
     .portrait {
       aspect-ratio: 4/5;
       background: var(--cream);
@@ -976,6 +977,10 @@
       <span>Nick Heydon</span>
     </div>
     <div class="about-grid">
+      <figure class="portrait">
+        <img src="/PHOTO-2026-12-08-15-35-48.jpg" width="1133" height="1053" alt="Nick Heydon in a linen shirt, arm outstretched mid-story, in front of a bluestone building and balustrade" loading="lazy" />
+        <span class="plabel">On the walk</span>
+      </figure>
       <div class="about-copy">
         <h2>Once you know what you're <em>looking at</em>,<br />the whole city comes alive.</h2>
         <p>Nick Heydon is a Melbourne filmmaker, architectural tour guide and natural storyteller with a passion for uncovering the hidden stories of his home city. Nick brings architecture to life through his engaging blend of history, humour and human stories.</p>
