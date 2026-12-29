@@ -14,7 +14,8 @@ Plain static HTML, no build step. The homepage keeps its styles inline; the tour
 ├── melbourne-architecture-walking-tours.html     # Hub page listing every walk
 ├── garden-of-the-moon-walking-tour-arthurs-seat.html # Route 01 · Garden of the Moon
 ├── howard-lawson-walking-tour-melbourne.html     # Route 02 · Howard Lawson
-├── melbourne-lunchtime-walking-tour.html         # Route 03 · Nick’s City Hour
+├── melbourne-by-design-walking-tour.html         # Route 03 · Melbourne by Design
+├── melbourne-lunchtime-walking-tour.html         # Hidden · Nick’s City Hour
 ├── building-creative-melbourne-walking-tour.html # Hidden · Building Creative Melbourne
 ├── south-yarra-architecture-walking-tour.html    # Hidden · Train & Walk
 ├── site.css                                      # Shared styles for the hub and tour pages
@@ -57,11 +58,16 @@ Things Nick should confirm on the tour pages: the private/corporate walk offer, 
 |---|---|---|---|---|
 | 01 | Garden of the Moon | Australia’s weirdest beach resort | 2 hr / $60, limited release, Arthurs Seat | [DSBPC](https://www.trybooking.com/DSBPC) |
 | 02 | Howard Lawson | Glamour by the Yarra | 2.5 hr / $60 | [events/landing/1597379](https://www.trybooking.com/events/landing/1597379) |
-| 03 | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $40 | [DPCPF](https://www.trybooking.com/DPCPF) |
+| 03 | Melbourne by Design | See Melbourne differently. | 2 hr / $95 with a drink, CBD | [event/1696298](https://www.trybooking.com/au/event/1696298) |
+| Hidden | Nick’s City Hour | Get out. Bring your people. See the city differently. | 60 min / $40 | [DPCPF](https://www.trybooking.com/DPCPF) |
 | Hidden | Building Creative Melbourne | How architecture, art and big ideas shaped our city | 2 hr / $60 | [DOMNY](https://www.trybooking.com/DOMNY) |
 | Hidden | Train & Walk | South Yarra to Anzac Station | 2 hr / $60 | [DMWYX](https://www.trybooking.com/DMWYX) |
 
 Building Creative Melbourne and Train & Walk were hidden on 30 November 2026. Their homepage cards sit inside an HTML comment in `index.html`, and their tour pages still exist at their URLs, but nothing links to them and they are out of `sitemap.xml`. To bring one back, uncomment its card, add it to the hub, the More walks cards and the footer nav on each page, and put it back in the sitemap.
+
+Nick’s City Hour was hidden on 29 December 2026, when Melbourne by Design took its place as Route 03. Nick plans to start it up again. Its homepage card sits in its own HTML comment in `index.html`, directly under the Melbourne by Design card, and its page is still at `/melbourne-lunchtime-walking-tour` with nothing linking to it. Bringing it back takes the same steps as above, plus the hub copy that mentions it (the meta description, the ItemList, the FAQ answers, the Which walk list and the price range), and `priceRange` in the homepage JSON-LD. `git show fca586c` has every page as it was with City Hour live.
+
+The Melbourne by Design details (meeting point at Gordon Reserve, finish in the Collins Street precinct, groups of 20, drink included) come from its TryBooking page. Its photo is `melbourne-by-design-atrium.webp`, converted from `seemelbournedifferently.png`.
 
 The CBD Espresso & Architecture walk was dropped from the site on 8 September 2026 and has no page. The brief suggested `/melbourne-cbd-architecture-walking-tour/` for it; add that page if the walk comes back.
 
